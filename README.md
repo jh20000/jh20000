@@ -94,7 +94,6 @@ Building projects around data-driven systems, AI Agents, and LLM-based applicati
 | SQLD (SQL 개발자) | 2025.04.04 | 한국데이터산업진흥원 |
 
 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=wngud3842)](https://solved.ac/wngud3842/)
 
 
 
